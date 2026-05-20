@@ -8,7 +8,7 @@ const Home = ()=>{
     const [searchParams, setSearchParams] = useSearchParams()
 
     useEffect(()=>{
-        fetch("http://localhost:5000/api/v1/products?"+searchParams).then((res)=> res.json()).then((msg)=> setProducts(msg.products))
+        fetch("https://prithivi-mern.onrender.com/api/v1/products?"+searchParams).then((res)=> res.json()).then((msg)=> setProducts(msg.products))
     },[searchParams])
 
     

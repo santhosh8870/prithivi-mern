@@ -10,7 +10,7 @@ const ProductDetail = ({cartItems, setCartItems}) => {
     const [qty, setQty] = useState(1)
 
     useEffect(()=>{
-        fetch("http://localhost:5000/api/v1/product/"+id).then((res)=> res.json()).then((msg)=> setProduct(msg["product"]))
+        fetch("https://prithivi-mern.onrender.com/api/v1/product/"+id).then((res)=> res.json()).then((msg)=> setProduct(msg["product"]))
     },[])
 
     function AddToCart(){
